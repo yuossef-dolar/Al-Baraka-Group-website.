@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Al-Baraka Group — Contact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav-logo">
+      <img src="factory icon.png" alt="Al-Baraka Logo"/>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-header fade-in">
+    <div class="sec-label">05 — Contact</div>
+    <h1>Let's Do <em>Business</em></h1>
+  </div>
+
+  <section class="section">
+    <div class="container fade-in">
+      <p class="contact-intro">Reach out directly through any of the channels below for business inquiries, partnerships, or project consultations.</p>
+
+      <div class="contact-grid">
+
+        <a href="https://wa.me/201115222284" target="_blank" class="contact-card contact-wa">
+          <div class="cc-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.534 5.856L.057 23.428a.75.75 0 00.916.916l5.573-1.477A11.943 11.943 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.716 9.716 0 01-4.953-1.355l-.355-.212-3.308.876.877-3.308-.212-.355A9.716 9.716 0 012.25 12C2.25 6.615 6.615 2.25 12 2.25S21.75 6.615 21.75 12 17.385 21.75 12 21.75z"/></svg>
+          </div>
+          <div>
+            <p class="cc-title">WhatsApp</p>
+            <p class="cc-val">+20 111 522 2284</p>
+            <p class="cc-action">Tap to chat →</p>
+          </div>
+        </a>
+
+        <div class="contact-card">
+          <div class="cc-icon cc-phone">📞</div>
+          <div>
+            <p class="cc-title">Phone Numbers</p>
+            <a href="tel:+201115222284" class="cc-val cc-link">+20 111 522 2284</a>
+            <a href="tel:+201014821869" class="cc-val cc-link" style="margin-top:6px">+20 101 482 1869</a>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="cc-icon cc-email">✉</div>
+          <div>
+            <p class="cc-title">Email</p>
+            <a href="mailto:hany_soliman95@yahoo.com" class="cc-val cc-link">hany_soliman95@yahoo.com</a>
+            <p class="cc-action" style="margin-top:8px">Send an email →</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="email-form-wrap">
+        <h3 class="form-title">Send a Message</h3>
+        <form class="email-form" onsubmit="sendEmail(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Your Name</label>
+              <input type="text" id="fname" placeholder="John Smith" required/>
+            </div>
+            <div class="form-group">
+              <label>Your Email</label>
+              <input type="email" id="femail" placeholder="you@example.com" required/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Subject</label>
+            <input type="text" id="fsubject" placeholder="Business inquiry / Partnership" required/>
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea id="fmessage" rows="5" placeholder="Tell us about your project or inquiry..." required></textarea>
+          </div>
+          <button type="submit" class="form-submit">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+  <div class="next-page-wrap">
+  <a href="index.html" class="next-page-btn">
+    Back to Home <span class="arrow">→</span>
+  </a>
+</div>
+
+  <footer class="footer">
+    <p><strong>Hany Fathy Soliman</strong> — CEO, Al-Baraka Group · Egypt</p>
+    <p style="margin-top:4px">Faculty of Commerce, Cairo University</p>
+  </footer>
+
+  <script>
+    function sendEmail(e) {
+      e.preventDefault();
+      const name    = document.getElementById('fname').value;
+      const email   = document.getElementById('femail').value;
+      const subject = document.getElementById('fsubject').value;
+      const message = document.getElementById('fmessage').value;
+      const body    = `Name: ${name}%0AEmail: ${email}%0A%0A${message}`;
+      window.location.href = `mailto:hany_soliman95@yahoo.com?subject=${encodeURIComponent(subject)}&body=${body}`;
+    }
+  </script>
+
+</body>
+</html>
